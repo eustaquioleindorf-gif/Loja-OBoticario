@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfumes Premium em Oferta | Promoções Imperdíveis</title>
+    <meta name="description" content="Descubra nossa edição exclusiva de perfumes e kits selecionados com até 50% OFF. Frete grátis nas primeiras 100 compras. Garanta já!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #211915;
+            --accent: #F3A1C9;
+            --price: #C32B2B;
+            --gold: #C9A15A;
+            --background: #F6F4F3;
+            --green: #6FA286;
+            --white: #FFFFFF;
+            --light-gray: #EFEFEF;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background);
+            color: var(--primary);
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+        
+        /* Header */
+        header {
+            background-color: var(--green);
+            color: var(--white);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        header.scrolled {
+            background-color: rgba(255, 255, 255, 0.95);
+            color: var(--primary);
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--gold);
+        }
+        
+        .logo-icon {
+            margin-right: 0.5rem;
+            font-size: 1.5rem;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav li {
+            margin-left: 1.5rem;
+        }
+        
+        nav a {
+            color: inherit;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--gold);
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+        }
+        
+        .cart-icon {
+            position: relative;
+            margin-left: 1.5rem;
+            cursor: pointer;
+        }
+        
+        .cart-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--price);
+            color: white;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            font-size: 0.7rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        /* Hero Section */
+        .hero {
+            height: 720px;
+            background: linear-gradient(135deg, #F6F4F3 0%, #F0ECE9 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: 80px;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxkZWZzPjxwYXR0ZXJuIGlkPSJwYXR0ZXJuIiB4PSIwIiB5PSIwIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI3BhdHRlcm4pIi8+PC9zdmc+');
+            opacity: 0.3;
+        }
+        
+        .hero-content {
+            max-width: 1200px;
+            width: 100%;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-text {
+            flex: 1;
+            max-width: 500px;
+        }
+        
+        .hero-title {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: #555;
+        }
+        
+        .hero-cta {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--primary);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 2px solid var(--gold);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+        
+        .hero-cta:hover::before {
+            left: 100%;
+        }
+        
+        .hero-cta:hover {
+            background-color: transparent;
+            color: var(--gold);
+        }
+        
+        .hero-microcopy {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+        
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .perfume-container {
+            position: relative;
+            width: 300px;
+            height: 400px;
+            perspective: 1000px;
+        }
+        
+        .perfume-bottle {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+            border-radius: 20px 20px 60px 60px;
+            position: relative;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            transform-style: preserve-3d;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .perfume-bottle::before {
+            content: '';
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            width: 80%;
+            height: 60%;
+            background: linear-gradient(90deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0.1) 100%);
+            border-radius: 10px;
+        }
+        
+        .perfume-cap {
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--gold) 0%, #E6C17A 100%);
+            border-radius: 10px 10px 0 0;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotateX(5deg); }
+            50% { transform: translateY(-20px) rotateX(5deg); }
+        }
+        
+        /* Products Section */
+        .section {
+            padding: 5rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--primary);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .product-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--accent);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 2;
+        }
+        
+        .product-image {
+            height: 200px;
+            background-color: #f9f9f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        
+        .product-bottle-small {
+            width: 80px;
+            height: 120px;
+            background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+            border-radius: 10px 10px 30px 30px;
+            position: relative;
+        }
+        
+        .product-bottle-small::before {
+            content: '';
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            width: 80%;
+            height: 60%;
+            background: linear-gradient(90deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0.1) 100%);
+            border-radius: 5px;
+        }
+        
+        .product-info {
+            padding: 1.5rem;
+        }
+        
+        .product-name {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .product-description {
+            color: #777;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .product-pricing {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .original-price {
+            text-decoration: line-through;
+            color: #999;
+            margin-right: 0.5rem;
+        }
+        
+        .current-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--price);
+        }
+        
+        .product-cta {
+            display: block;
+            width: 100%;
+            background-color: var(--primary);
+            color: var(--white);
+            border: none;
+            padding: 0.8rem;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .product-cta:hover {
+            background-color: var(--gold);
+            color: var(--primary);
+        }
+        
+        /* Kits Section */
+        .kits-section {
+            background-color: var(--white);
+        }
+        
+        .kits-carousel {
+            display: flex;
+            overflow-x: auto;
+            gap: 2rem;
+            padding: 1rem 0;
+            scrollbar-width: thin;
+            scrollbar-color: var(--accent) var(--light-gray);
+        }
+        
+        .kits-carousel::-webkit-scrollbar {
+            height: 8px;
+        }
+        
+        .kits-carousel::-webkit-scrollbar-track {
+            background: var(--light-gray);
+            border-radius: 10px;
+        }
+        
+        .kits-carousel::-webkit-scrollbar-thumb {
+            background: var(--accent);
+            border-radius: 10px;
+        }
+        
+        .kit-card {
+            min-width: 300px;
+            background-color: var(--background);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .kit-image {
+            height: 200px;
+            background: linear-gradient(135deg, #F3A1C9 0%, #F6C6D9 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        
+        .kit-box {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, var(--white) 0%, #F9F9F9 100%);
+            border-radius: 10px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .kit-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 20px;
+            background-color: var(--accent);
+            border-radius: 5px 5px 0 0;
+        }
+        
+        .kit-info {
+            padding: 1.5rem;
+        }
+        
+        .kit-name {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .kit-description {
+            color: #777;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .kit-cta {
+            display: inline-block;
+            background-color: transparent;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .kit-cta:hover {
+            background-color: var(--primary);
+            color: var(--white);
+        }
+        
+        /* Testimonials Section */
+        .testimonials-section {
+            background-color: rgba(249, 234, 240, 0.5);
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .testimonial-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 4rem;
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+            line-height: 1;
+        }
+        
+        .testimonial-text {
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--light-gray);
+            margin-right: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--accent);
+            font-weight: bold;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 0.2rem;
+        }
+        
+        .author-info p {
+            font-size: 0.9rem;
+            color: #777;
+        }
+        
+        .rating {
+            color: var(--gold);
+            margin-top: 0.2rem;
+        }
+        
+        /* Urgency Section */
+        .urgency-section {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 4rem 0;
+        }
+        
+        .urgency-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .urgency-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .urgency-cta {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--primary);
+            padding: 1.2rem 2.5rem;
+            border-radius: 4px;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+        
+        .urgency-cta:hover {
+            background-color: var(--white);
+            transform: scale(1.05);
+        }
+        
+        .counter {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .counter-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 1rem;
+            border-radius: 5px;
+            min-width: 80px;
+        }
+        
+        .counter-number {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        
+        .counter-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* FAQ Section */
+        .faq-section {
+            background-color: var(--white);
+        }
+        
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .faq-item {
+            margin-bottom: 1.5rem;
+        }
+        
+        .faq-question {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        
+        .faq-answer {
+            color: #777;
+            font-size: 0.9rem;
+        }
+        
+        .guarantee-badge {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--light-gray);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            margin-top: 1rem;
+        }
+        
+        .guarantee-badge i {
+            color: var(--green);
+            margin-right: 0.5rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--green);
+            color: var(--white);
+            padding: 4rem 0 2rem;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        
+        .footer-column h3 {
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background-color: var(--gold);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+        
+        .newsletter-form {
+            display: flex;
+            margin-top: 1rem;
+        }
+        
+        .newsletter-input {
+            flex: 1;
+            padding: 0.8rem;
+            border: none;
+            border-radius: 4px 0 0 4px;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .newsletter-button {
+            background-color: var(--gold);
+            color: var(--primary);
+            border: none;
+            padding: 0 1.2rem;
+            border-radius: 0 4px 4px 0;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .newsletter-button:hover {
+            background-color: var(--white);
+        }
+        
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 2rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 3rem;
+        }
+        
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+        
+        .security-badges {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .security-badge {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero-text {
+                margin-bottom: 3rem;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .header-container {
+                flex-direction: column;
+                padding: 1rem;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav li {
+                margin: 0 0.5rem;
+            }
+            
+            .header-actions {
+                margin-top: 1rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .urgency-title {
+                font-size: 2rem;
+            }
+        }
+        
+        /* Page Indicator */
+        .page-indicator {
+            text-align: center;
+            padding: 1rem 0;
+            background-color: var(--light-gray);
+            font-weight: 600;
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">🌸</span>
+                Boti<span>Promo</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#products">Categorias</a></li>
+                    <li><a href="#kits">Kits</a></li>
+                    <li><a href="#testimonials">Promoções</a></li>
+                    <li><a href="#testimonials">Avaliações</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="cart-icon">
+                    🛒
+                    <span class="cart-badge">3</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Indicator -->
+    <div class="page-indicator">
+        Página Exclusiva Boti Promo
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">A Essência que Marca — Promoção Limitada</h1>
+                <p class="hero-subtitle">Edição de perfumes e kits selecionados com até 50% OFF</p>
+                <a href="#products" class="hero-cta">Garanta Já — Estoque Limitado</a>
+                <p class="hero-microcopy">Frete grátis nas primeiras 100 compras</p>
+            </div>
+            <div class="hero-image">
+                <div class="perfume-container">
+                    <div class="perfume-bottle">
+                        <div class="perfume-cap"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section" id="products">
+        <div class="container">
+            <h2 class="section-title">Destaques da Coleção</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-badge">Oferta Relâmpago</div>
+                    <div class="product-image">
+                        <div class="product-bottle-small"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Egeo Dolce</h3>
+                        <p class="product-description">Fragrância doce e marcante com notas de melancia e algodão-doce.</p>
+                        <div class="product-pricing">
+                            <span class="original-price">R$ 149,90</span>
+                            <span class="current-price">R$ 89,90</span>
+                        </div>
+                        <button class="product-cta">Comprar com Desconto</button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-badge">Oferta Relâmpago</div>
+                    <div class="product-image">
+                        <div class="product-bottle-small"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Lily</h3>
+                        <p class="product-description">Elegante e sofisticado com notas florais de lírio e jasmim.</p>
+                        <div class="product-pricing">
+                            <span class="original-price">R$ 159,90</span>
+                            <span class="current-price">R$ 99,90</span>
+                        </div>
+                        <button class="product-cta">Comprar com Desconto</button>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-badge">Oferta Relâmpago</div>
+                    <div class="product-image">
+                        <div class="product-bottle-small"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Floratta</h3>
+                        <p class="product-description">Fragrância feminina e romântica com notas de rosas e frutas vermelhas.</p>
+                        <div class="product-pricing">
+                            <span class="original-price">R$ 139,90</span>
+                            <span class="current-price">R$ 79,90</span>
+                        </div>
+                        <button class="product-cta">Comprar com Desconto</button>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-badge">Oferta Relâmpago</div>
+                    <div class="product-image">
+                        <div class="product-bottle-small"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Coffee Woman</h3>
+                        <p class="product-description">Aromas intensos de café com toques de baunilha e chocolate.</p>
+                        <div class="product-pricing">
+                            <span class="original-price">R$ 169,90</span>
+                            <span class="current-price">R$ 109,90</span>
+                        </div>
+                        <button class="product-cta">Comprar com Desconto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kits Section -->
+    <section class="section kits-section" id="kits">
+        <div class="container">
+            <h2 class="section-title">Kits para Presentear</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: #777;">Embalagens limitadas com produtos selecionados</p>
+            <div class="kits-carousel">
+                <!-- Kit 1 -->
+                <div class="kit-card">
+                    <div class="kit-image">
+                        <div class="kit-box"></div>
+                    </div>
+                    <div class="kit-info">
+                        <h3 class="kit-name">Kit Luxúria</h3>
+                        <p class="kit-description">Perfume Egeo Dolce + Creme Hidratante + Sabonete Líquido</p>
+                        <a href="#" class="kit-cta">Ver Kit</a>
+                    </div>
+                </div>
+                
+                <!-- Kit 2 -->
+                <div class="kit-card">
+                    <div class="kit-image">
+                        <div class="kit-box"></div>
+                    </div>
+                    <div class="kit-info">
+                        <h3 class="kit-name">Kit Romance</h3>
+                        <p class="kit-description">Perfume Lily + Loção Corporal + Velas Aromáticas</p>
+                        <a href="#" class="kit-cta">Ver Kit</a>
+                    </div>
+                </div>
+                
+                <!-- Kit 3 -->
+                <div class="kit-card">
+                    <div class="kit-image">
+                        <div class="kit-box"></div>
+                    </div>
+                    <div class="kit-info">
+                        <h3 class="kit-name">Kit Elegancia</h3>
+                        <p class="kit-description">Perfume Floratta + Body Splash + Pó Compacto</p>
+                        <a href="#" class="kit-cta">Ver Kit</a>
+                    </div>
+                </div>
+                
+                <!-- Kit 4 -->
+                <div class="kit-card">
+                    <div class="kit-image">
+                        <div class="kit-box"></div>
+                    </div>
+                    <div class="kit-info">
+                        <h3 class="kit-name">Kit Deleite</h3>
+                        <p class="kit-description">Perfume Coffee Woman + Café Gourmet + Caneca Exclusiva</p>
+                        <a href="#" class="kit-cta">Ver Kit</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">O Que Nossas Clientes Dizem</h2>
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <div class="rating">★★★★★ <span style="color: var(--primary);">4.8/5 baseado em 342 avaliações</span></div>
+            </div>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        <p>O melhor presente que já dei! Minha mãe adorou o kit, a embalagem é linda e o perfume tem uma fixação incrível.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <h4>Ana Carolina</h4>
+                            <p>São Paulo, SP</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        <p>Comprei o Egeo Dolce e estou completamente apaixonada! Chegou super rápido e a fragrância é exatamente como esperava.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div class="author-info">
+                            <h4>Mariana Silva</h4>
+                            <p>Rio de Janeiro, RJ</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        <p>Perfume marcante, fixação incrível! Já é o terceiro que compro dessa marca e nunca me decepcionei. Recomendo!</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">J</div>
+                        <div class="author-info">
+                            <h4>Juliana Andrade</h4>
+                            <p>Belo Horizonte, MG</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency Section -->
+    <section class="urgency-section">
+        <div class="container">
+            <h2 class="urgency-title">Promoção Exclusiva por Tempo Limitado</h2>
+            <p class="urgency-subtitle">Aproveite os descontos antes que acabe o estoque</p>
+            
+            <div class="counter">
+                <div class="counter-item">
+                    <div class="counter-number" id="days">05</div>
+                    <div class="counter-label">Dias</div>
+                </div>
+                <div class="counter-item">
+                    <div
